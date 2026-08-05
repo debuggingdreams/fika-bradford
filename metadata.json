@@ -1,0 +1,6 @@
+{
+  "name": "FIKA Bradford — Speciality Coffee & Bakery",
+  "description": "A sleek, minimalist landing page for FIKA Bradford speciality coffee shop featuring interactive menus, location info, and social integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
